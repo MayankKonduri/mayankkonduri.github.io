@@ -55,7 +55,7 @@ PROJECTS = [
  [('Code on GitHub', GH + '/ExcelwithDell-Team7'), ('Slides (PDF)', 'docs/dell-slides.pdf')]),
 ('maven', 'MAVEN', 'A hands-free TV remote',
  'It understands your voice and hand gestures, so people who find small buttons hard to press can control a TV. I designed the circuit board, the software and the app. Patent pending.',
- 'maven.jpg', 'The finished MAVEN device: a green circuit board on a Raspberry Pi', 'January 2026 to now', 'Founder and builder',
+ 'maven.jpg', 'The finished MAVEN device: a green circuit board on a Raspberry Pi', 'June 2026 to now', 'Founder and builder',
  '''<p>MAVEN stands for Multimodal Ambient Vision-Embedded Navigator. It helps older people and people with limited mobility control a TV without a remote. You can say “volume up” or hold up an open palm, and MAVEN sends the TV the same infrared signal your remote would.</p>
 <h2>How it works</h2><p>A camera and a microphone connect to a Raspberry Pi. Small AI models on the Pi turn speech into text and track 21 points on your hand. MAVEN matches what you said or did to a button, then an infrared light sends that button's signal. The AI runs on the device, so your voice and video stay private.</p>
 <h2>What I built</h2><p>I started with loose wires on a breadboard, then designed my own circuit board to replace them. I also wrote the software and a phone app that connects to MAVEN and teaches it the buttons from any infrared remote.</p>
@@ -121,7 +121,7 @@ PROJECTS = [
 JOBS = [
 ('texas-ece', 'ECE 406 Technical Mentor', 'UT Austin, Electrical and Computer Engineering', 'Aug – Dec 2026', ['Guide undergraduates through programming and design exercises', 'Co-create exam-prep materials with faculty']),
 ('texas-robotics', 'Student Researcher, Living with Robots Lab', 'Texas Robotics', 'Jan – Dec 2026', ['Co-developed Read the Room, a ROS 2 pipeline deciding when a robot speaks, 7× faster than an LLM', 'First-authored a doorway HRI paper using YOLO and FaceNet, cutting response time by 35%']),
-('yc', 'Founder, MAVEN', 'Y Combinator Startup School 2026', 'Jul 2026', ['Built a hands-free TV controller with on-device gesture and speech recognition', 'Selected from 30K+ applicants for YC Startup School; awarded $25K in compute']),
+('yc', 'Founder, MAVEN', 'Y Combinator Startup School 2026', 'Jun 2026 – now', ['Built a hands-free TV controller with on-device gesture and speech recognition', 'Selected from 30K+ applicants for YC Startup School; awarded $25K in compute']),
 ('dell', 'AI and Business Strategy Fellow', 'Dell Technologies, Excel with Dell Program', 'Jan – May 2026', ['Selected as 1 of 50 students from 450+ applicants', 'Led a product risk engine projecting $5.8M in revenue protection; placed 3rd nationwide']),
 ('texas-science', 'Theoretical Machine Learning Research Assistant', 'UT Austin, College of Natural Sciences', 'Apr 2025 – May 2026', ['Ran 1K+ SGD experiments on initializations, finding a 10–15% noise tolerance', 'Presented at SciML ’25 and CBMS ’25; invited to lecture at SIAM AN26']),
 ('uh', 'Computational Oncology Research Assistant', 'University of Houston', 'Mar 2023 – Sep 2025', ['Built a DNN for parameter estimation in PDE tumor models (NSF-funded)', 'Cut MSE by 20% with a physics-consistent custom loss']),
