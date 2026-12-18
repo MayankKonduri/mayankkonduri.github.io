@@ -22,6 +22,7 @@ It is a plain static site: HTML, CSS and a little JavaScript, with no framework.
 | The circuit lines behind the top section | `trace.svg` |
 | Pictures | `img/` (then point to the new file in `content.py`) |
 | Résumé | replace `Mayank-Konduri-Resume.pdf`, keeping the same name |
+| Turn the Résumé button off (it shows a pop-up message instead) or back on | `RESUME_ON` and `RESUME_NOTE` at the top of `content.py` |
 | Papers linked from project pages | `docs/` (then add a button in that project's list in `content.py`) |
 
 Do not edit `index.html`, `404.html`, `sitemap.xml` or the files in `projects/` by hand. `build.py` writes them, so it would overwrite your changes.
