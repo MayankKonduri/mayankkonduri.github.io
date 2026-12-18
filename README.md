@@ -1,6 +1,6 @@
 # mayankkonduri.github.io
 
-My personal website. It will live at https://mayankkonduri.github.io once GitHub Pages is turned on.
+My personal website, live at https://mayankkonduri.github.io/.
 
 It is a plain static site: HTML, CSS and a little JavaScript, with no framework. A short Python script writes the pages from one text file.
 
@@ -56,5 +56,5 @@ It is hidden from search: anyone with the link can open it, but every page asks 
 ## Good to know
 
 - `img/og.png` is the picture shown when someone shares the link on LinkedIn or in a message. If you change the top of the home page, replace it with a new 1200 by 630 screenshot of the top section, fully typed.
-- Keep your phone number and personal email off the site.
+- Your phone number is only on the résumé PDF. Keep it and your personal email out of the page text.
 - Colors: burnt orange `#bf5700`, black `#111`, white. Fonts: Space Mono for headings and the console, Space Grotesk for paragraphs.
