@@ -21,7 +21,7 @@ It is a plain static site: HTML, CSS and a little JavaScript, with no framework.
 | A project picture that plays a video | put the .mp4 in `video/`, then add it to `VIDEO` near the top of `build.py` |
 | The circuit lines behind the top section | `trace.svg` |
 | Pictures | `img/` (then point to the new file in `content.py`) |
-| Résumé | replace `Mayank-Konduri-Resume.pdf`, keeping the same name |
+| Résumé | put the PDF in this folder as `Mayank-Konduri-Resume.pdf` (it is offline for now) |
 | Turn the Résumé button off (it shows a pop-up message instead) or back on | `RESUME_ON` and `RESUME_NOTE` at the top of `content.py` |
 | Papers linked from project pages | `docs/` (then add a button in that project's list in `content.py`) |
 

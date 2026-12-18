@@ -186,6 +186,7 @@ certs = ''.join(cert(*c) for c in CERTS)
 # The Résumé button: the PDF, or a pop-up with RESUME_NOTE while the résumé is down (RESUME_ON in content.py).
 MAILTO = dict(LINKS)['Email']
 if RESUME_ON:
+    assert os.path.exists('Mayank-Konduri-Resume.pdf'), 'RESUME_ON is True: put the résumé in this folder as Mayank-Konduri-Resume.pdf first'
     CVLINK, CVNOTE = '<a href="Mayank-Konduri-Resume.pdf" id="cv">Résumé</a>', ''
 else:
     note = e(RESUME_NOTE).replace('{email}', f'<a href="{MAILTO}?subject=R%C3%A9sum%C3%A9%20request">{MAILTO[7:]}</a>')
