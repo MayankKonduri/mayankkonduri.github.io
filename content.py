@@ -8,7 +8,7 @@ SHOW_IN_SEARCH = False
 # The Résumé button. True: it opens Mayank-Konduri-Resume.pdf (put that file in this folder first). False: it shows RESUME_NOTE
 # in a pop-up instead ({email} becomes your clickable UT email). Run build.py and push after changing.
 RESUME_ON = False
-RESUME_NOTE = 'Sorry, the user pulled down the résumé this week and is making updates. Please email {email} for the résumé. Thanks!'
+RESUME_NOTE = 'Sorry, I pulled down the résumé this week and am making several updates. If critical, please email {email} for the résumé. Thanks!'
 
 GH = 'https://github.com/MayankKonduri'
 GH_PROFILE = GH + '?tab=repositories'   # where the GitHub button on the home page goes
