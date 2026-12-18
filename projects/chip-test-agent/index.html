@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chip Test Agent: AI that hunts for chip defects | Mayank Konduri</title>
+<meta name="description" content="An AI agent searches 112,500 simulated test results for the cause of failing chips. I measured how its tools limit what it can find.">
+<meta name="author" content="Mayank Konduri">
+<link rel="canonical" href="https://mayankkonduri.github.io/projects/chip-test-agent/"><meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#bf5700">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Mayank Konduri">
+<meta property="og:title" content="Chip Test Agent: AI that hunts for chip defects | Mayank Konduri"><meta property="og:description" content="An AI agent searches 112,500 simulated test results for the cause of failing chips. I measured how its tools limit what it can find.">
+<meta property="og:url" content="https://mayankkonduri.github.io/projects/chip-test-agent/"><meta property="og:image" content="https://mayankkonduri.github.io/img/chip-report.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../styles.css">
+<script>{const nav=(performance.getEntriesByType('navigation')[0]||{}).type,go=y=>addEventListener('load',()=>setTimeout(()=>scrollTo({top:y,behavior:'instant'}),0)),drop=()=>history.replaceState(null,'',location.pathname+location.search),inProject=/\/projects\//.test(location.pathname);/*R*/if(nav==='reload'){history.scrollRestoration='manual';if(location.hash){drop();go(0)}}else if(!inProject){try{if(sessionStorage.backHome){sessionStorage.removeItem('backHome');history.scrollRestoration='manual';if(location.hash)drop();go(+sessionStorage.homeY||0)}}catch(e){}}/*E*/addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href]');if(!a)return;const h=a.getAttribute('href');try{if(!inProject&&/(^|\/)projects\//.test(h)){sessionStorage.homeY=scrollY;history.scrollRestoration='auto'}else if(inProject&&/^(\.\.\/)+(#[\w-]*)?$/.test(h))sessionStorage.backHome='1'}catch(e){}},true);const clean=()=>{const t=location.hash&&document.getElementById(location.hash.slice(1));if(location.hash&&!(t&&t.classList.contains('pg')))drop()};addEventListener('hashchange',()=>setTimeout(clean,0));addEventListener('load',()=>setTimeout(clean,0))}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Chip Test Agent", "headline": "Chip Test Agent: AI that hunts for chip defects", "description": "An AI agent searches 112,500 simulated test results for the cause of failing chips. I measured how its tools limit what it can find.", "url": "https://mayankkonduri.github.io/projects/chip-test-agent/", "image": "https://mayankkonduri.github.io/img/chip-report.jpg", "author": {"@type": "Person", "@id": "https://mayankkonduri.github.io/#person", "name": "Mayank Konduri", "url": "https://mayankkonduri.github.io/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="in"><a class="me" href="../../">Mayank Konduri</a><nav aria-label="Main"><a href="../../#projects">Projects</a><a href="../../#research">Research</a><a href="../../#experience">Experience</a><a href="../../#awards">Awards</a><a href="../../Mayank-Konduri-Resume.pdf">Résumé</a></nav></div></header>
+<main id="main">
+<article class="proj"><div class="top"><div class="in"><p class="path"><a href="../../" aria-label="Home">~</a>/<a href="../../#projects">projects</a>/chip-test-agent</p><h1>Chip Test Agent</h1><p class="lead">AI that hunts for chip defects</p></div></div>
+<div class="light"><div class="in"><div class="body"><aside><dl><dt>When</dt><dd>Summer 2026</dd><dt>Who</dt><dd>Independent project</dd></dl><a class="btn" href="https://github.com/MayankKonduri/ate-agent-triage">Code on GitHub</a><a class="btn" href="https://github.com/MayankKonduri/ate-agent-triage/blob/main/docs/Mayank_Konduri_AI-Assisted_Root-Cause_Triage.pdf">Paper (PDF)</a><a class="btn" href="https://github.com/MayankKonduri/ate-agent-triage/blob/main/results/full_defect_4d.pdf">Agent Report (PDF)</a></aside><div class="words"><p>Companies that design chips often get only test data back from the factory. When too many chips fail, an engineer has to find the cause by deciding what to look at next: the lot, the wafer, the temperature, the voltage, or the position on the wafer.</p>
+<h2>What I built</h2><p>I made an AI agent that does that search. It asks questions of the data, reads the answers and decides what to ask next. I tested it on 112,500 simulated measurements with a hidden defect that only shows up when four conditions happen together.</p>
+<h2>What I studied</h2><p>Across 40 runs, I changed only the tools the agent could use. The model, instructions and data stayed the same. With too few tools, the agent missed causes it had no way to see. It also sometimes reported a cause when nothing was wrong, which is why an engineer should check its work. I wrote it up as an 8-page paper.</p></div></div><p class="next">Next project: <a href="../../projects/read-the-room/">Read the Room</a></p></div></div></article>
+</main>
+<footer id="contact"><div class="in"><h2>Say hello</h2><a href="https://www.linkedin.com/in/mayank-konduri/" rel="me">LinkedIn</a><a href="mailto:mayank.konduri@utexas.edu">Email</a></div><div class="edge" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></footer>
+</body>
+</html>

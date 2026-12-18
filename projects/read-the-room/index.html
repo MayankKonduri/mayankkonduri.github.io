@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read the Room: A robot that knows when to talk | Mayank Konduri</title>
+<meta name="description" content="It watches and listens, then decides if it is polite to start a conversation. 70 people rated it above a rule-based robot on every question.">
+<meta name="author" content="Mayank Konduri">
+<link rel="canonical" href="https://mayankkonduri.github.io/projects/read-the-room/"><meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#bf5700">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Mayank Konduri">
+<meta property="og:title" content="Read the Room: A robot that knows when to talk | Mayank Konduri"><meta property="og:description" content="It watches and listens, then decides if it is polite to start a conversation. 70 people rated it above a rule-based robot on every question.">
+<meta property="og:url" content="https://mayankkonduri.github.io/projects/read-the-room/"><meta property="og:image" content="https://mayankkonduri.github.io/img/demo-greet.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../styles.css">
+<script>{const nav=(performance.getEntriesByType('navigation')[0]||{}).type,go=y=>addEventListener('load',()=>setTimeout(()=>scrollTo({top:y,behavior:'instant'}),0)),drop=()=>history.replaceState(null,'',location.pathname+location.search),inProject=/\/projects\//.test(location.pathname);/*R*/if(nav==='reload'){history.scrollRestoration='manual';if(location.hash){drop();go(0)}}else if(!inProject){try{if(sessionStorage.backHome){sessionStorage.removeItem('backHome');history.scrollRestoration='manual';if(location.hash)drop();go(+sessionStorage.homeY||0)}}catch(e){}}/*E*/addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href]');if(!a)return;const h=a.getAttribute('href');try{if(!inProject&&/(^|\/)projects\//.test(h)){sessionStorage.homeY=scrollY;history.scrollRestoration='auto'}else if(inProject&&/^(\.\.\/)+(#[\w-]*)?$/.test(h))sessionStorage.backHome='1'}catch(e){}},true);const clean=()=>{const t=location.hash&&document.getElementById(location.hash.slice(1));if(location.hash&&!(t&&t.classList.contains('pg')))drop()};addEventListener('hashchange',()=>setTimeout(clean,0));addEventListener('load',()=>setTimeout(clean,0))}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Read the Room", "headline": "Read the Room: A robot that knows when to talk", "description": "It watches and listens, then decides if it is polite to start a conversation. 70 people rated it above a rule-based robot on every question.", "url": "https://mayankkonduri.github.io/projects/read-the-room/", "image": "https://mayankkonduri.github.io/img/demo-greet.jpg", "author": {"@type": "Person", "@id": "https://mayankkonduri.github.io/#person", "name": "Mayank Konduri", "url": "https://mayankkonduri.github.io/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="in"><a class="me" href="../../">Mayank Konduri</a><nav aria-label="Main"><a href="../../#projects">Projects</a><a href="../../#research">Research</a><a href="../../#experience">Experience</a><a href="../../#awards">Awards</a><a href="../../Mayank-Konduri-Resume.pdf">Résumé</a></nav></div></header>
+<main id="main">
+<article class="proj"><div class="top"><div class="in"><p class="path"><a href="../../" aria-label="Home">~</a>/<a href="../../#projects">projects</a>/read-the-room</p><h1>Read the Room</h1><p class="lead">A robot that knows when to talk</p></div></div>
+<div class="light"><div class="in"><div class="show" role="region" aria-roledescription="carousel" aria-label="Read the Room pictures"><div class="slides"><figure class="slide"><div class="pic"><img src="../../img/room-system.jpg" width="1600" height="623" alt="Diagram of the system from sensors to decision to speech"></div><figcaption>The whole system, from sensors to speech</figcaption></figure><figure class="slide"><div class="pic"><img src="../../img/room-playground.jpg" width="1300" height="802" alt="Testing page with scene controls and robot replies" loading=lazy></div><figcaption>The page we used to test the robot's decisions</figcaption></figure><figure class="slide"><div class="pic"><img src="../../img/demo-walk.jpg" width="520" height="390" alt="A person walking past the robot in the lab without looking at it" loading=lazy></div><figcaption>Walking past without looking: the robot stays quiet</figcaption></figure><figure class="slide"><div class="pic"><img src="../../img/demo-greet.jpg" width="527" height="397" alt="Mayank Konduri stopping in front of the robot in the lab, inside the green box the robot draws around a person it sees" loading=lazy></div><figcaption>Stopping to look at it: the robot says hello</figcaption></figure><figure class="slide"><div class="pic"><img src="../../img/room-speed.jpg" width="1400" height="793" alt="Bar chart: Jev decides in 131 ms, the large language model in 966 to 1031 ms" loading=lazy></div><figcaption>Jev decides in 131 ms, about 7 times faster than a large language model</figcaption></figure><figure class="slide"><div class="pic"><img src="../../img/room-ratings.jpg" width="1132" height="606" alt="Chart comparing ratings of the two robots in seven hallway scenes" loading=lazy></div><figcaption>How people rated each robot in seven hallway scenes</figcaption></figure></div><div class="ctl"><button type="button" aria-label="Picture 1 of 6: The whole system, from sensors to speech"><i></i></button><button type="button" aria-label="Picture 2 of 6: The page we used to test the robot&#x27;s decisions"><i></i></button><button type="button" aria-label="Picture 3 of 6: Walking past without looking: the robot stays quiet"><i></i></button><button type="button" aria-label="Picture 4 of 6: Stopping to look at it: the robot says hello"><i></i></button><button type="button" aria-label="Picture 5 of 6: Jev decides in 131 ms, about 7 times faster than a large language model"><i></i></button><button type="button" aria-label="Picture 6 of 6: How people rated each robot in seven hallway scenes"><i></i></button></div></div><div class="body"><aside><dl><dt>When</dt><dd>Fall 2026</dd><dt>Who</dt><dd>With Jenna Lee, Arjun Rao, Trisha Darure and Swathi Karthikeyan</dd></dl><a class="btn" href="https://github.com/MayankKonduri/read-the-room">Code on GitHub</a><a class="btn" href="../../docs/read-the-room-paper.pdf">Paper (PDF)</a><a class="btn" href="https://github.com/MayankKonduri/read-the-room/blob/main/docs/ReadTheRoom_slides.pdf">Slides (PDF)</a></aside><div class="words"><p>A robot that greets everyone gets annoying fast. Read the Room lets a robot look at the situation first, then choose to greet, answer, wait or stay quiet. We built it in the Living with Robots Lab at Texas Robotics, as part of the Freshman Research Initiative.</p>
+<h2>How it works</h2><p>A camera and microphones measure how far away a person is, which way they face, how they move and how loud the room is. That becomes a short text description. Once a second, an AI decision model reads it and picks an action. Nobody wrote social rules for it.</p>
+<h2>What we found</h2><p>The model decides in about 131 milliseconds, around seven times faster than the large language model we compared it with. In our study, 70 people watched videos of a robot in seven hallway scenes. Half saw ours, and half saw one that follows fixed rules. Ours scored higher on every question. On whether the robot did the right thing, it averaged 6.1 out of 7, against 4.3.</p><p>The gap came from the tricky scenes, like someone walking past on a phone call. In simple scenes, where both robots made the same choice, ours had no advantage.</p></div></div><p class="next">Next project: <a href="../../projects/excel-with-dell/">Product Risk Detector</a></p></div></div><script>
+// The picture slideshow on project pages. build.py puts this file inside each project page.
+// Under the pictures is one bar segment per picture: click a segment to jump to that picture.
+// Without JavaScript the pictures simply stack, one under another.
+{
+const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const TIME = 5000;   // how long each picture stays, in milliseconds (keep equal to the 5s in styles.css)
+
+for (const box of document.querySelectorAll('.show:not([data-on])')) {
+  box.dataset.on = '1';
+  box.classList.add('js');
+  const S = [...box.querySelectorAll('.slide')], seg = [...box.querySelectorAll('.ctl button')], n = S.length;
+  let i = 0, timer = 0, left = TIME, start = 0, playing = false, seen = false, held = false;
+
+  // Start or pause the clock, keeping the time already spent on this picture.
+  const sync = () => {
+    const run = !calm && seen && !held && !document.hidden;
+    if (run && !playing) { playing = true; start = performance.now(); timer = setTimeout(() => go(i + 1), left); }
+    if (!run && playing) { playing = false; clearTimeout(timer); left = Math.max(0, left - (performance.now() - start)); }
+    box.classList.toggle('held', !run);
+  };
+  const go = k => {
+    S[i].classList.remove('on'); S[i].setAttribute('aria-hidden', 'true');
+    i = (k + n) % n;
+    S[i].classList.add('on'); S[i].removeAttribute('aria-hidden');
+    seg.forEach((b, j) => {
+      b.classList.toggle('done', j < i); b.classList.toggle('cur', j === i); b.classList.remove('run');
+      if (j === i) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
+    });
+    if (!calm) { void seg[i].offsetWidth; seg[i].classList.add('run'); }
+    clearTimeout(timer); playing = false; left = TIME; sync();
+  };
+
+  S.forEach((s, k) => { if (k) s.setAttribute('aria-hidden', 'true'); });
+  S[0].classList.add('on');
+  seg.forEach((b, k) => { b.onclick = () => go(k); });
+  go(0);
+
+  box.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(i - 1); seg[i].focus(); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(i + 1); seg[i].focus(); }
+  });
+
+  // Hold still while someone points at it or tabs into it.
+  box.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') { held = true; sync(); } });
+  box.addEventListener('pointerleave', () => { held = false; sync(); });
+  box.addEventListener('focusin', () => { held = true; sync(); });
+  box.addEventListener('focusout', e => { if (!box.contains(e.relatedTarget)) { held = false; sync(); } });
+
+  // Swipe on phones.
+  const frame = box.querySelector('.slides');
+  let x0 = null;
+  frame.addEventListener('pointerdown', e => { x0 = e.clientX; });
+  frame.addEventListener('pointercancel', () => { x0 = null; });
+  frame.addEventListener('pointerup', e => {
+    if (x0 === null) return;
+    const dx = e.clientX - x0; x0 = null;
+    if (Math.abs(dx) > 40) go(dx < 0 ? i + 1 : i - 1);
+  });
+
+  // Only move while the slideshow is on screen.
+  new IntersectionObserver(h => { seen = h[h.length - 1].isIntersecting; sync(); }, {threshold: .3}).observe(frame);
+  document.addEventListener('visibilitychange', sync);
+}
+}
+</script></article>
+</main>
+<footer id="contact"><div class="in"><h2>Say hello</h2><a href="https://www.linkedin.com/in/mayank-konduri/" rel="me">LinkedIn</a><a href="mailto:mayank.konduri@utexas.edu">Email</a></div><div class="edge" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></footer>
+</body>
+</html>

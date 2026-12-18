@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /img/
+Disallow: /docs/
+Disallow: /video/
+Disallow: /*.pdf$
+Allow: /img/og.png

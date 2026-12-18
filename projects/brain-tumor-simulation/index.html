@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brain Tumor Simulation: Reading a tumor&#x27;s speed from one picture | Mayank Konduri</title>
+<meta name="description" content="A neural network works out how fast a simulated tumor is spreading. Research with Prof. Andreas Mang at the University of Houston.">
+<meta name="author" content="Mayank Konduri">
+<link rel="canonical" href="https://mayankkonduri.github.io/projects/brain-tumor-simulation/"><meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#bf5700">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Mayank Konduri">
+<meta property="og:title" content="Brain Tumor Simulation: Reading a tumor&#x27;s speed from one picture | Mayank Konduri"><meta property="og:description" content="A neural network works out how fast a simulated tumor is spreading. Research with Prof. Andreas Mang at the University of Houston.">
+<meta property="og:url" content="https://mayankkonduri.github.io/projects/brain-tumor-simulation/"><meta property="og:image" content="https://mayankkonduri.github.io/img/tumor.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../styles.css">
+<script>{const nav=(performance.getEntriesByType('navigation')[0]||{}).type,go=y=>addEventListener('load',()=>setTimeout(()=>scrollTo({top:y,behavior:'instant'}),0)),drop=()=>history.replaceState(null,'',location.pathname+location.search),inProject=/\/projects\//.test(location.pathname);/*R*/if(nav==='reload'){history.scrollRestoration='manual';if(location.hash){drop();go(0)}}else if(!inProject){try{if(sessionStorage.backHome){sessionStorage.removeItem('backHome');history.scrollRestoration='manual';if(location.hash)drop();go(+sessionStorage.homeY||0)}}catch(e){}}/*E*/addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href]');if(!a)return;const h=a.getAttribute('href');try{if(!inProject&&/(^|\/)projects\//.test(h)){sessionStorage.homeY=scrollY;history.scrollRestoration='auto'}else if(inProject&&/^(\.\.\/)+(#[\w-]*)?$/.test(h))sessionStorage.backHome='1'}catch(e){}},true);const clean=()=>{const t=location.hash&&document.getElementById(location.hash.slice(1));if(location.hash&&!(t&&t.classList.contains('pg')))drop()};addEventListener('hashchange',()=>setTimeout(clean,0));addEventListener('load',()=>setTimeout(clean,0))}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Brain Tumor Simulation", "headline": "Brain Tumor Simulation: Reading a tumor's speed from one picture", "description": "A neural network works out how fast a simulated tumor is spreading. Research with Prof. Andreas Mang at the University of Houston.", "url": "https://mayankkonduri.github.io/projects/brain-tumor-simulation/", "image": "https://mayankkonduri.github.io/img/tumor.jpg", "author": {"@type": "Person", "@id": "https://mayankkonduri.github.io/#person", "name": "Mayank Konduri", "url": "https://mayankkonduri.github.io/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="in"><a class="me" href="../../">Mayank Konduri</a><nav aria-label="Main"><a href="../../#projects">Projects</a><a href="../../#research">Research</a><a href="../../#experience">Experience</a><a href="../../#awards">Awards</a><a href="../../Mayank-Konduri-Resume.pdf">Résumé</a></nav></div></header>
+<main id="main">
+<article class="proj"><div class="top"><div class="in"><p class="path"><a href="../../" aria-label="Home">~</a>/<a href="../../#projects">projects</a>/brain-tumor-simulation</p><h1>Brain Tumor Simulation</h1><p class="lead">Reading a tumor's speed from one picture</p></div></div>
+<div class="light"><div class="in"><div class="show" role="region" aria-roledescription="carousel" aria-label="Brain Tumor Simulation pictures"><div class="slides"><figure class="slide"><div class="pic"><img src="../../img/tumor.jpg" width="1400" height="309" alt="Brain scans leading to a predicted tumor"></div><figcaption>From brain scans to a predicted tumor</figcaption></figure><figure class="slide"><div class="pic"><img src="../../img/poster-tumor-2024.jpg" width="937" height="842" alt="Poster: DNNs for Parameter Identification in Semi-Linear Parabolic PDEs" loading=lazy></div><figcaption>Our 2024 poster</figcaption></figure><figure class="slide"><div class="pic"><img src="../../img/mayank-siam-2024.jpg" width="1400" height="911" alt="Mayank Konduri standing beside the 2024 research poster" loading=lazy></div><figcaption>With our poster at the 2024 SIAM meeting at Baylor University</figcaption></figure><figure class="slide"><div class="pic"><img src="../../img/poster-tumor.jpg" width="1296" height="972" alt="Poster: Model-Constrained Deep Learning for Parameter Estimation in Semi-Linear Parabolic PDEs" loading=lazy></div><figcaption>Our 2025 poster</figcaption></figure></div><div class="ctl"><button type="button" aria-label="Picture 1 of 4: From brain scans to a predicted tumor"><i></i></button><button type="button" aria-label="Picture 2 of 4: Our 2024 poster"><i></i></button><button type="button" aria-label="Picture 3 of 4: With our poster at the 2024 SIAM meeting at Baylor University"><i></i></button><button type="button" aria-label="Picture 4 of 4: Our 2025 poster"><i></i></button></div></div><div class="body"><aside><dl><dt>When</dt><dd>March 2023 to September 2025</dd><dt>Who</dt><dd>With Prof. Andreas Mang, SCOPA Lab, University of Houston</dd></dl><a class="btn" href="https://github.com/MayankKonduri/scopa-lab-brain-tumor-simulation">Code on GitHub</a><a class="btn" href="https://github.com/MayankKonduri/scopa-lab-brain-tumor-simulation/blob/main/docs/poster-2025.pdf">2025 poster (PDF)</a></aside><div class="words"><p>A scan shows what a tumor looks like today, but not how quickly its cells are spreading. I worked on finding that hidden speed with AI, in research funded by the National Science Foundation (CAREER Award #2145845).</p>
+<h2>How it works</h2><p>A math model grows thousands of simulated tumors, each with different settings. A neural network sees the finished tumors and learns to work back to the settings that made them. All of the data is simulated. The brain scans above are an illustration from our poster.</p>
+<h2>What we found</h2><p>It works very well on clean data and gets harder as the data gets noisier. Building the physics into the training made the answers more accurate, but training took about 43 times longer.</p><p>We made posters of this work for SIAM meetings in 2024 and 2025.</p></div></div><p class="next">Next project: <a href="../../projects/neural-network-geometry/">Geometry of Neural Networks</a></p></div></div><script>
+// The picture slideshow on project pages. build.py puts this file inside each project page.
+// Under the pictures is one bar segment per picture: click a segment to jump to that picture.
+// Without JavaScript the pictures simply stack, one under another.
+{
+const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const TIME = 5000;   // how long each picture stays, in milliseconds (keep equal to the 5s in styles.css)
+
+for (const box of document.querySelectorAll('.show:not([data-on])')) {
+  box.dataset.on = '1';
+  box.classList.add('js');
+  const S = [...box.querySelectorAll('.slide')], seg = [...box.querySelectorAll('.ctl button')], n = S.length;
+  let i = 0, timer = 0, left = TIME, start = 0, playing = false, seen = false, held = false;
+
+  // Start or pause the clock, keeping the time already spent on this picture.
+  const sync = () => {
+    const run = !calm && seen && !held && !document.hidden;
+    if (run && !playing) { playing = true; start = performance.now(); timer = setTimeout(() => go(i + 1), left); }
+    if (!run && playing) { playing = false; clearTimeout(timer); left = Math.max(0, left - (performance.now() - start)); }
+    box.classList.toggle('held', !run);
+  };
+  const go = k => {
+    S[i].classList.remove('on'); S[i].setAttribute('aria-hidden', 'true');
+    i = (k + n) % n;
+    S[i].classList.add('on'); S[i].removeAttribute('aria-hidden');
+    seg.forEach((b, j) => {
+      b.classList.toggle('done', j < i); b.classList.toggle('cur', j === i); b.classList.remove('run');
+      if (j === i) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
+    });
+    if (!calm) { void seg[i].offsetWidth; seg[i].classList.add('run'); }
+    clearTimeout(timer); playing = false; left = TIME; sync();
+  };
+
+  S.forEach((s, k) => { if (k) s.setAttribute('aria-hidden', 'true'); });
+  S[0].classList.add('on');
+  seg.forEach((b, k) => { b.onclick = () => go(k); });
+  go(0);
+
+  box.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(i - 1); seg[i].focus(); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(i + 1); seg[i].focus(); }
+  });
+
+  // Hold still while someone points at it or tabs into it.
+  box.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') { held = true; sync(); } });
+  box.addEventListener('pointerleave', () => { held = false; sync(); });
+  box.addEventListener('focusin', () => { held = true; sync(); });
+  box.addEventListener('focusout', e => { if (!box.contains(e.relatedTarget)) { held = false; sync(); } });
+
+  // Swipe on phones.
+  const frame = box.querySelector('.slides');
+  let x0 = null;
+  frame.addEventListener('pointerdown', e => { x0 = e.clientX; });
+  frame.addEventListener('pointercancel', () => { x0 = null; });
+  frame.addEventListener('pointerup', e => {
+    if (x0 === null) return;
+    const dx = e.clientX - x0; x0 = null;
+    if (Math.abs(dx) > 40) go(dx < 0 ? i + 1 : i - 1);
+  });
+
+  // Only move while the slideshow is on screen.
+  new IntersectionObserver(h => { seen = h[h.length - 1].isIntersecting; sync(); }, {threshold: .3}).observe(frame);
+  document.addEventListener('visibilitychange', sync);
+}
+}
+</script></article>
+</main>
+<footer id="contact"><div class="in"><h2>Say hello</h2><a href="https://www.linkedin.com/in/mayank-konduri/" rel="me">LinkedIn</a><a href="mailto:mayank.konduri@utexas.edu">Email</a></div><div class="edge" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></footer>
+</body>
+</html>
