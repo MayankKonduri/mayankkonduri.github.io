@@ -76,7 +76,7 @@ const CMD = {
   projects: go('projects'), skills: go('skills'), contact: go('contact'),
   list: () => { projects().forEach(p => say(btn(p.id, 'open ' + p.id), '  ' + p.tag)); say('Click one, or type its name.'); },
   research: go('research'), experience: go('experience'), awards: go('awards'), certifications: go('certifications'),
-  resume: () => { say('Opening my résumé.'); document.querySelector('header a[href$=".pdf"]').click(); },
+  resume: () => { say('Opening my résumé.'); document.querySelector('a[href$="Resume.pdf"]').click(); },
   email: () => say('Email me at ', email(), '.'),
   clear: () => { log.replaceChildren(); scr.style.height = ''; past.length = at = 0; },
   whoami: () => say(scr.querySelector('h1').textContent),

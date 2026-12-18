@@ -6,6 +6,7 @@
 SHOW_IN_SEARCH = False
 
 GH = 'https://github.com/MayankKonduri'
+GH_PROFILE = GH + '?tab=repositories'   # where the GitHub button on the home page goes
 LINKEDIN = 'https://www.linkedin.com/in/mayank-konduri/'
 ORCID = 'https://orcid.org/0009-0006-6622-0411'
 LINKS = [('LinkedIn', LINKEDIN), ('Email', 'mailto:mayank.konduri@utexas.edu')]
