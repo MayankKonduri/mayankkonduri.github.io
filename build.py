@@ -217,7 +217,7 @@ for k, (slug, name, tag, short, pic, alt, when, who, text, pics, links) in enume
     r, nxt = '../../', PROJECTS[(k + 1) % len(PROJECTS)]
     top = video(slug, name, pic, alt, r) if slug in VIDEO else '' if slug in NOPIC else slideshow(slug, name, pic, alt, pics, r) if pics else f'<figure class="main">{im(pic, alt, r, False)}</figure>'
     buttons = ''.join(f'<a class="btn" href="{e(u if u.startswith(("http", "mailto:")) else r + u)}">{n}</a>' for n, u in links)
-    page(f'projects/{slug}/', f'{name}: {tag} | Mayank Konduri', short, f'''<article class="proj"><div class="top"><div class="in"><p class="path"><a href="{r}" aria-label="Home">~</a>/<a href="{r}#projects">projects</a>/{slug}</p><h1>{name}</h1><p class="lead">{tag}</p></div></div>
+    page(f'projects/{slug}/', f'{name}: {tag} | Mayank Konduri', short, f'''<article class="proj"><div class="top"><div class="in"><p class="path"><a href="{r}" aria-label="Home">~</a>/<a href="{r}#projects">projects</a>/{slug}</p><h1>{name}</h1><p class="lead">{tag}</p>{f'<p class="full">{keep(SUBTITLE[slug])}</p>' if slug in SUBTITLE else ''}</div></div>
 <div class="light"><div class="in">{top}<div class="body"><aside><dl><dt>When</dt><dd>{when}</dd><dt>Who</dt><dd>{who}</dd></dl>{buttons}</aside><div class="words">{text}</div></div><p class="next">Next project: <a href="{r}projects/{nxt[0]}/">{nxt[1]}</a></p></div></div>{f"<script>{chr(10)}{SHOWJS}</script>" if pics else ""}</article>''', pic, {
         '@context': 'https://schema.org', '@type': 'CreativeWork', 'name': name, 'headline': f'{name}: {tag}', 'description': short,
         'url': f'{URL}/projects/{slug}/', 'image': f'{URL}/img/{pic}', 'author': {'@type': 'Person', '@id': URL + '/#person', 'name': 'Mayank Konduri', 'url': URL + '/'}})
