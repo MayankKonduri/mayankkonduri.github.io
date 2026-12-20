@@ -157,8 +157,8 @@ SKILLS = [
 # title, authors and year, page on this site
 # Papers: (title, authors, where the title links, tags, [(link label, link)]).
 PAPERS = [
-('Context-Driven Conversation Initiation for a Service Robot Using a Pretrained Decision Model', 'J. Lee, A. Rao, T. Darure, S. Karthikeyan, M. Konduri. 2026.', 'projects/read-the-room/',
- ['HRI', 'Robotics', 'LLMs'], [('PDF', 'docs/read-the-room-paper.pdf'), ('Project', 'projects/read-the-room/')]),
+('Low-Latency Conversation Initiation for Service Robots Using a Pretrained Decision Model', 'M. Konduri, J. Lee, A. Rao, T. Darure, S. Karthikeyan. 2026.', 'projects/read-the-room/',
+ ['First author', 'HRI', 'Robotics', 'LLMs'], [('PDF', 'docs/read-the-room-paper.pdf'), ('Project', 'projects/read-the-room/')]),
 ('Does Tool Schema Design Bound the Root-Cause Discovery Rate of a Tool-Calling LLM Agent on Post-Silicon ATE Data?', 'M. Konduri. 2026.', 'projects/chip-test-agent/',
  ['Sole author', 'LLM agents', 'Chip testing'], [('PDF', GH + '/ate-agent-triage/blob/main/docs/Mayank_Konduri_AI-Assisted_Root-Cause_Triage.pdf'), ('Project', 'projects/chip-test-agent/')]),
 ('Integrating Facial Recognition and Conversational AI for Human-Robot Doorway Interaction', 'M. Konduri, R. Palivela, D. Rayas, A. Slanin, J. Hart. 2026.', 'docs/doorway-interaction-paper.pdf',
