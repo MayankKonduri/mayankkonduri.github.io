@@ -168,7 +168,7 @@ PAPERS = [
 ]
 
 # Longer technical title, shown small under the tagline on a project's page.
-SUBTITLE = {'read-the-room': 'Low-Latency Decision-Making via Contextual Perception for Human-Robot Interaction'}
+SUBTITLE = {'read-the-room': 'Low-Latency Conversation Initiation for Service Robots Using a Pretrained Decision Model'}
 
 # Home page project cards: (topics, tools shown on the card).
 STACK = {
